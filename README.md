@@ -1,5 +1,9 @@
 # https://actonmass.org
 
+## Important update
+
+As of July 2026, this is no longer the source code of the Act On Mass website. The website is now handled by the CMS directly by the AOM team. 
+
 ## Content edition
 
 Most content can be edited via the https://actonmass.org/admin/ admin UI.
