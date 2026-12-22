@@ -2,7 +2,7 @@
 
 ## Important update
 
-As of July 2026, this is no longer the source code of the Act On Mass website. The website is now handled by the CMS directly by the AOM team. 
+As of July 2026, this is no longer the source code of the Act On Mass website. The website is now handled directly by the Act On Mass team via a CMS. 
 
 ## Content edition
 
